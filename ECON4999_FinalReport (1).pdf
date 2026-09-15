@@ -1,3 +1,0 @@
-git mv old-file-name.txt new-file-name.txt
-git commit -m "How does the U.S monetary policy affect global interest rates"
-git push origin main
