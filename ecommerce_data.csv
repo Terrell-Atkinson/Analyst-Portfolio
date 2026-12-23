@@ -1,0 +1,17 @@
+"region","product_category","total_revenue","total_quantity","order_rows","revenue_share_pct"
+East,Electronics,823606.7,3296,836,8.06
+East,Clothing,805165.2,3236,790,7.88
+East,Home,493498.34,2002,498,4.83
+East,Beauty,349818.22,1298,330,3.42
+North,Electronics,944901.86,3720,924,9.25
+North,Clothing,729318.86,3006,756,7.14
+North,Home,516369.54,2028,484,5.05
+North,Beauty,372426.64,1574,388,3.64
+South,Electronics,974111.36,3702,910,9.53
+South,Clothing,696726.28,2856,730,6.82
+South,Home,440296.2,1720,432,4.31
+South,Beauty,382147.96,1490,344,3.74
+West,Electronics,917178.52,3500,884,8.97
+West,Clothing,832653.1,3244,786,8.15
+West,Home,514003.76,2148,524,5.03
+West,Beauty,427328.94,1628,384,4.18
